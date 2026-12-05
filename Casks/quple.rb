@@ -1,9 +1,9 @@
 cask "quple" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.3"
-  sha256 arm:   "0e818f758cc98373e9a672f5ff8558ae572fd67a579f9c2dd169f7586ad21484",
-         intel: "65998a4cae62af4bc6348139a2ca953ac9773c3f30d3d2b2faa3798e9b33276b"
+  version "0.1.4"
+  sha256 arm:   "adcaa470b8b7baaf9f1d4875b29667d632450f512c1e7aa96a06074d7777655f",
+         intel: "228677f3618416b526119da867bf55f3de85b6487c17172b8f3b97e292ebee50"
 
   url "https://git.quineglobal.com/quine-global/quple/releases/download/v#{version}/Quple-#{arch}-apple-darwin.app.zip"
   name "Quple"
