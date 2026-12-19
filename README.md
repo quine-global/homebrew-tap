@@ -9,17 +9,19 @@ brew tap quine/tap https://git.quineglobal.com/quine-global/homebrew-tap.git
 brew trust quine/tap
 brew install --cask quintodrome
 brew install --cask quine-hyper
+brew install --cask pippin
 ```
 
 | Cask | App | Source |
 |------|-----|--------|
 | `quintodrome` | Quintodrome (Navidrome desktop app) | [git.quineglobal.com](https://git.quineglobal.com/quine-global/quintodrome) |
 | `quine-hyper` | Hyper terminal, Quine fork | [GitHub](https://github.com/quine-global/hyper) |
+| `pippin` | Client for macOS High Performance Screen Sharing, Quine fork | [git.quineglobal.com](https://git.quineglobal.com/quine-global/pippin) |
 
 `quine-hyper` works on macOS and on Homebrew on Linux (x86_64 and arm64, as an
 AppImage). On macOS it installs `Hyper.app` and the `hyper` command, like the
 official `hyper` cask, so only one of the two can be installed there.
-`quintodrome` is macOS only.
+`quintodrome` is macOS only, and `pippin` is macOS on Apple silicon only.
 
 The URL is required: without one, `brew tap` assumes a GitHub repo. Homebrew
 refuses to load casks from a tap you haven't trusted, hence `brew trust`.
@@ -38,6 +40,7 @@ brew untap quine/quintodrome   # or quine-global/tap
 brew tap quine/tap https://git.quineglobal.com/quine-global/homebrew-tap.git
 ```
 
-Both casks are updated automatically by their app's release workflow:
-[Quintodrome](https://git.quineglobal.com/quine-global/quintodrome) on
-Forgejo, [Hyper](https://github.com/quine-global/hyper) on GitHub.
+The casks are updated automatically by their app's release workflow:
+[Quintodrome](https://git.quineglobal.com/quine-global/quintodrome) and
+[pippin](https://git.quineglobal.com/quine-global/pippin) on Forgejo,
+[Hyper](https://github.com/quine-global/hyper) on GitHub.
