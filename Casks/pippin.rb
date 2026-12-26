@@ -1,6 +1,6 @@
 cask "pippin" do
-  version "0.2.0-q-canary.1"
-  sha256 "a2fd9ae0bd5fb129cbe25cb3c4409e96876bf060f58ad0b11a8a13da1c6fc191"
+  version "0.2.1-q"
+  sha256 "67a6d90aa1bdc907ab7848caaa3c615b46283850885991634945889dbead103c"
 
   url "https://git.quineglobal.com/quine-global/pippin/releases/download/v#{version}/Pippin-aarch64-apple-darwin.app.zip"
   name "Pippin"
