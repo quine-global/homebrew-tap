@@ -5,7 +5,7 @@ cask "pippin" do
   url "https://git.quineglobal.com/quine-global/pippin/releases/download/v#{version}/Pippin-aarch64-apple-darwin.app.zip"
   name "Pippin"
   desc "Client for macOS High Performance Screen Sharing"
-  homepage "https://git.quineglobal.com/quine-global/pippin"
+  homepage "https://git.quineglobal.com/quine-global/pippin.git"
 
   depends_on arch: :arm64
   depends_on macos: ">= :ventura"

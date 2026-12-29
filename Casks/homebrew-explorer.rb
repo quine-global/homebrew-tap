@@ -5,7 +5,7 @@ cask "homebrew-explorer" do
   url "https://git.quineglobal.com/quine-global/homebrew-explorer/releases/download/v#{version}/Homebrew-Explorer-macos.app.zip"
   name "Homebrew Explorer"
   desc "Browse, install and upgrade Homebrew packages"
-  homepage "https://git.quineglobal.com/quine-global/homebrew-explorer"
+  homepage "https://git.quineglobal.com/quine-global/homebrew-explorer.git"
 
   depends_on macos: :monterey
 
