@@ -7,7 +7,7 @@ cask "homebrew-explorer" do
   desc "Browse, install and upgrade Homebrew packages"
   homepage "https://git.quineglobal.com/quine-global/homebrew-explorer"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Homebrew Explorer.app"
 
