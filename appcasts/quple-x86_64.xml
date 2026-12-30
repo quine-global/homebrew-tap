@@ -3,12 +3,16 @@
   <channel>
     <title>Quple</title>
     <item>
-      <title>Quple 0.1.4</title>
-      <sparkle:version>47</sparkle:version>
-      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
-      <pubDate>Sat, 05 Dec 2026 22:31:49 +0000</pubDate>
-      <description><![CDATA[Calls ring: a ringtone and a notification with Accept/Decline; Quple stays in the menu bar when its window is closed<br>]]></description>
-      <enclosure url="https://git.quineglobal.com/quine-global/quple/releases/download/v0.1.4/Quple-x86_64-apple-darwin.app.zip" type="application/octet-stream" sparkle:edSignature="aXGa5ae9uq8h73yA1PN7SyOzmOjcSARXhJARyH1juYVsNHt5Lxpd/QEp1NE/p0PVuuUKLAKnuNTeI6MpDkwIBA==" length="7858851"/>
+      <title>Quple 0.1.5</title>
+      <sparkle:version>78</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+      <pubDate>Wed, 30 Dec 2026 20:58:36 +0000</pubDate>
+      <description><![CDATA[Simpler setup: one server address<br>
+<br>
+- Calls always use your Quple server's own Jitsi. The server field on the call screen, and meet.jit.si, are gone.<br>
+- On another Quple server? Enter just its address; Quple finds where to sign in.<br>
+- Incoming and missed calls say which server they came from.<br>]]></description>
+      <enclosure url="https://git.quineglobal.com/quine-global/quple/releases/download/v0.1.5/Quple-x86_64-apple-darwin.app.zip" type="application/octet-stream" sparkle:edSignature="K1/9DBmKNr4xmh3bXXG6YGIXmzlicUBT1yagaqIey+OpSZ4tEoleNbyQT0kl0E6S7Vi3uD+Vw4EUQZ1wrZmMBQ==" length="7946543"/>
     </item>
   </channel>
 </rss>
