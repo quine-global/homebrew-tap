@@ -1,6 +1,6 @@
 cask "homebrew-explorer" do
-  version "1.0.0"
-  sha256 "9e8535744400423dca5ca018cfca33378c03e939ac1a81a288e4ae1c6f9f586c"
+  version "1.0.1"
+  sha256 "b2cdfcc1e46314390e7e8069b2c5954ae6b4d88d06c71ca68bc42ce4c6e4dbd6"
 
   url "https://git.quineglobal.com/quine-global/homebrew-explorer/releases/download/v#{version}/Homebrew-Explorer-macos.app.zip"
   name "Homebrew Explorer"
