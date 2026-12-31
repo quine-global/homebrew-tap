@@ -3,13 +3,13 @@
   <channel>
     <title>Homebrew Explorer</title>
     <item>
-      <title>Homebrew Explorer 1.0.3</title>
-      <sparkle:version>46</sparkle:version>
-      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <title>Homebrew Explorer 1.0.4</title>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <pubDate>Thu, 31 Dec 2026 21:22:37 +0000</pubDate>
-      <description><![CDATA[A new icon, and Homebrew Explorer › Check for Updates…. The app now also checks for updates by itself, when it opens and once a day.<br>]]></description>
-      <enclosure url="https://git.quineglobal.com/quine-global/homebrew-explorer/releases/download/v1.0.3/Homebrew-Explorer-macos.app.zip" type="application/octet-stream" sparkle:edSignature="zX94dI18QLpn6pshgJlQOYX8BzlneXAi+xpCdFyacQM/85K29IaLP8cna9RlYjRtw5bQu1a4doaC2iXdY/I7DQ==" length="18588227"/>
+      <pubDate>Thu, 31 Dec 2026 21:30:56 +0000</pubDate>
+      <description><![CDATA[The app's internal ID and copyright now say Quine Global.<br>]]></description>
+      <enclosure url="https://git.quineglobal.com/quine-global/homebrew-explorer/releases/download/v1.0.4/Homebrew-Explorer-macos.app.zip" type="application/octet-stream" sparkle:edSignature="qAndtks79BGA6Z05rX2vFJtMJ6Ime2wRRlqXwA2CtQ8zDBvM6m5yisMWROqcm5Le6RbTAfGFBJWlI/YHUduQAw==" length="18588240"/>
     </item>
   </channel>
 </rss>

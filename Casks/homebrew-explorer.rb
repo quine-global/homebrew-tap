@@ -1,6 +1,6 @@
 cask "homebrew-explorer" do
-  version "1.0.3"
-  sha256 "daee46dc5b2180cda7ed50ea42edd61fe7d1f73774d78046922e4bd35d85e689"
+  version "1.0.4"
+  sha256 "9bd04fe4f750d0b05b4f64eb94d27ebb82f34698d5dc66dba4a0b8caf7be0738"
 
   url "https://git.quineglobal.com/quine-global/homebrew-explorer/releases/download/v#{version}/Homebrew-Explorer-macos.app.zip"
   name "Homebrew Explorer"
@@ -19,8 +19,13 @@ cask "homebrew-explorer" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Homebrew Explorer.app"]
   end
 
+  # com.philippeterson was the app's ID up to 1.0.3.
   zap trash: [
+    "~/Library/Caches/com.quineglobal.homebrew-explorer",
+    "~/Library/HTTPStorages/com.quineglobal.homebrew-explorer",
     "~/Library/Preferences/com.philippeterson.homebrew-explorer.plist",
+    "~/Library/Preferences/com.quineglobal.homebrew-explorer.plist",
     "~/Library/Saved Application State/com.philippeterson.homebrew-explorer.savedState",
+    "~/Library/Saved Application State/com.quineglobal.homebrew-explorer.savedState",
   ]
 end
